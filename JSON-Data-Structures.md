@@ -1,5 +1,5 @@
-### `status_report`
-_This example data is from a 2021 Q5 PHEV_
+## Status Report
+### 2021 Q5 PHEV_
 ```json
 
 {
@@ -292,9 +292,345 @@ _This example data is from a 2021 Q5 PHEV_
    }
 }
 ```
+### Q4 BEV
+```json
+{
+  "access": {
+    "accessStatus": {
+      "value": {
+        "overallStatus": "safe",
+        "carCapturedTimestamp": "2023-10-25T03:16:23.833Z",
+        "doors": [
+          {
+            "name": "bonnet",
+            "status": [
+              "closed"
+            ]
+          },
+          {
+            "name": "trunk",
+            "status": [
+              "closed",
+              "locked"
+            ]
+          },
+          {
+            "name": "rearRight",
+            "status": [
+              "closed",
+              "locked"
+            ]
+          },
+          {
+            "name": "rearLeft",
+            "status": [
+              "closed",
+              "locked"
+            ]
+          },
+          {
+            "name": "frontRight",
+            "status": [
+              "closed",
+              "locked"
+            ]
+          },
+          {
+            "name": "frontLeft",
+            "status": [
+              "closed",
+              "locked"
+            ]
+          }
+        ],
+        "windows": [
+          {
+            "name": "sunRoof",
+            "status": [
+              "unsupported"
+            ]
+          },
+          {
+            "name": "roofCover",
+            "status": [
+              "unsupported"
+            ]
+          },
+          {
+            "name": "sunRoofRear",
+            "status": [
+              "unsupported"
+            ]
+          },
+          {
+            "name": "frontLeft",
+            "status": [
+              "closed"
+            ]
+          },
+          {
+            "name": "frontRight",
+            "status": [
+              "closed"
+            ]
+          },
+          {
+            "name": "rearLeft",
+            "status": [
+              "closed"
+            ]
+          },
+          {
+            "name": "rearRight",
+            "status": [
+              "closed"
+            ]
+          }
+        ],
+        "doorLockStatus": "locked"
+      }
+    }
+  },
+  "batteryChargingCare": {
+    "chargingCareSettings": {
+      "value": {
+        "batteryCareMode": "deactivated"
+      }
+    }
+  },
+  "charging": {
+    "batteryStatus": {
+      "value": {
+        "carCapturedTimestamp": "datetime.datetime(2024, 4, 10, 4, 15, 49, tzinfo=datetime.timezone.utc)",
+        "currentSOC_pct": 66,
+        "cruisingRangeElectric_km": 177
+      }
+    },
+    "chargingStatus": {
+      "value": {
+        "carCapturedTimestamp": "datetime.datetime(2024, 4, 10, 4, 15, 49, tzinfo=datetime.timezone.utc)",
+        "remainingChargingTimeToComplete_min": 0,
+        "chargingState": "notReadyForCharging",
+        "chargeMode": "manual",
+        "chargePower_kW": 0,
+        "chargeRate_kmph": 0,
+        "chargeType": "invalid",
+        "chargingSettings": "profile"
+      }
+    },
+    "chargingSettings": {
+      "value": {
+        "carCapturedTimestamp": "datetime.datetime(2024, 4, 10, 4, 15, 45, tzinfo=datetime.timezone.utc)",
+        "targetSOC_pct": 90
+      }
+    },
+    "plugStatus": {
+      "value": {
+        "carCapturedTimestamp": "datetime.datetime(2024, 4, 10, 4, 16, 30, tzinfo=datetime.timezone.utc)",
+        "plugConnectionState": "disconnected",
+        "plugLockState": "unlocked",
+        "externalPower": "unavailable",
+        "ledColor": "none"
+      }
+    },
+    "chargeMode": {
+      "value": {
+        "preferredChargeMode": "manual",
+        "availableChargeModes": [
+          "manual",
+          "timer"
+        ]
+      }
+    },
+    "chargingCareSettings": {
+      "value": {
+        "batteryCareMode": "deactivated"
+      }
+    }
+  },
+  "chargingTimers": {
+    "chargingTimersStatus": {
+      "value": {
+        "carCapturedTimestamp": "datetime.datetime(2024, 4, 10, 4, 15, 45, tzinfo=datetime.timezone.utc)",
+        "timeInCar": "datetime.datetime(2024, 4, 10, 6, 15, 46, tzinfo=datetime.timezone(datetime.timedelta(seconds=7200)))",
+        "timers": [
+          {
+            "id": 1,
+            "enabled": false,
+            "climatisation": false,
+            "recurringTimer": {
+              "departureTime": "10:00",
+              "targetTime": "10:00",
+              "repetitionDays": [
+                "monday",
+                "tuesday",
+                "wednesday",
+                "thursday",
+                "friday",
+                "saturday",
+                "sunday"
+              ],
+              "recurringOn": {
+                "mondays": true,
+                "tuesdays": true,
+                "wednesdays": true,
+                "thursdays": true,
+                "fridays": true,
+                "saturdays": true,
+                "sundays": true
+              }
+            }
+          },
+          {
+            "id": 2,
+            "enabled": false,
+            "climatisation": false,
+            "recurringTimer": {
+              "departureTime": "10:00",
+              "targetTime": "10:00",
+              "repetitionDays": [
+                "monday",
+                "tuesday",
+                "wednesday",
+                "thursday",
+                "friday",
+                "saturday",
+                "sunday"
+              ],
+              "recurringOn": {
+                "mondays": true,
+                "tuesdays": true,
+                "wednesdays": true,
+                "thursdays": true,
+                "fridays": true,
+                "saturdays": true,
+                "sundays": true
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "climatisation": {
+    "climatisationSettings": {
+      "value": {
+        "carCapturedTimestamp": "datetime.datetime(2024, 4, 10, 4, 15, 48, tzinfo=datetime.timezone.utc)",
+        "targetTemperature_C": 21,
+        "targetTemperature_F": 70,
+        "unitInCar": "celsius",
+        "climatizationAtUnlock": false,
+        "windowHeatingEnabled": false,
+        "zoneFrontLeftEnabled": false,
+        "zoneFrontRightEnabled": false
+      }
+    },
+    "climatisationStatus": {
+      "value": {
+        "carCapturedTimestamp": "datetime.datetime(2024, 4, 10, 4, 15, 49, tzinfo=datetime.timezone.utc)",
+        "climatisationState": "off"
+      }
+    },
+    "windowHeatingStatus": {
+      "value": {
+        "carCapturedTimestamp": "datetime.datetime(2024, 4, 10, 4, 15, 49, tzinfo=datetime.timezone.utc)",
+        "windowHeatingStatus": [
+          {
+            "windowLocation": "front",
+            "windowHeatingState": "off"
+          },
+          {
+            "windowLocation": "rear",
+            "windowHeatingState": "off"
+          }
+        ]
+      }
+    }
+  },
+  "fuelStatus": {
+    "rangeStatus": {
+      "value": {
+        "carCapturedTimestamp": "datetime.datetime(2024, 4, 10, 4, 15, 49, tzinfo=datetime.timezone.utc)",
+        "carType": "electric",
+        "primaryEngine": {
+          "type": "electric",
+          "currentSOC_pct": 66,
+          "remainingRange_km": 177
+        },
+        "totalRange_km": 177
+      }
+    }
+  },
+  "measurements": {
+    "rangeStatus": {
+      "value": {
+        "carCapturedTimestamp": "2024-04-10T04:14:41.973Z",
+        "electricRange": 177,
+        "totalRange_km": 177
+      }
+    },
+    "odometerStatus": {
+      "value": {
+        "carCapturedTimestamp": "2024-04-10T04:12:03.168Z",
+        "odometer": 15985
+      }
+    },
+    "fuelLevelStatus": {
+      "value": {
+        "carCapturedTimestamp": "2024-04-10T04:15:08.731Z",
+        "currentSOC_pct": 66,
+        "primaryEngineType": "electric",
+        "carType": "electric"
+      }
+    }
+  },
+  "readiness": {
+    "readinessStatus": {
+      "value": {
+        "connectionState": {
+          "isOnline": true,
+          "isActive": false,
+          "batteryPowerLevel": "comfort",
+          "dailyPowerBudgetAvailable": true
+        },
+        "connectionWarning": {
+          "insufficientBatteryLevelWarning": false,
+          "dailyPowerBudgetWarning": false
+        }
+      }
+    }
+  },
+  "vehicleLights": {
+    "lightsStatus": {
+      "value": {
+        "carCapturedTimestamp": "2023-10-25T03:16:23.82Z",
+        "lights": [
+          {
+            "name": "right",
+            "status": "off"
+          },
+          {
+            "name": "left",
+            "status": "off"
+          }
+        ]
+      }
+    }
+  },
+  "vehicleHealthWarnings": {
+    "warningLights": {
+      "value": {
+        "carCapturedTimestamp": "2024-04-10T03:18:07.203Z",
+        "mileage_km": 15985
+      }
+    }
+  }
+}
 
-### `get_climater`
-_This example data is from a 2021 Q5 PHEV_
+```
+
+## Get Climater
+### 2021 Q5 PHEV
 ```json
 {
    "climater": {
@@ -437,8 +773,9 @@ _This example data is from a 2021 Q5 PHEV_
    }
 }
 ```
-### `get_tripdata`
-_This example data is from a 2021 Q5 PHEV and has been limited to the first few entries after sorting_
+## Get Trip Data
+### 2021 Q5 PHEV
+_Data has been limited to 5 entries, but actual data returned is extensive_
 ```json
 {
    "tripDataList": {
