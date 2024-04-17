@@ -1,0 +1,519 @@
+### `status_report`
+_This example data is from a 2021 Q5 PHEV_
+```json
+
+{
+   "access": {
+      "accessStatus": {
+         "value": {
+            "overallStatus": "safe",
+            "carCapturedTimestamp": "datetime.datetime(2024, 4, 11, 12, 37, 7, tzinfo=datetime.timezone.utc)",
+            "doors": [
+               {
+                  "name": "bonnet",
+                  "status": [
+                     "closed"
+                  ]
+               },
+               {
+                  "name": "frontLeft",
+                  "status": [
+                     "locked",
+                     "closed"
+                  ]
+               },
+               {
+                  "name": "frontRight",
+                  "status": [
+                     "locked",
+                     "closed"
+                  ]
+               },
+               {
+                  "name": "rearLeft",
+                  "status": [
+                     "locked",
+                     "closed"
+                  ]
+               },
+               {
+                  "name": "rearRight",
+                  "status": [
+                     "locked",
+                     "closed"
+                  ]
+               },
+               {
+                  "name": "trunk",
+                  "status": [
+                     "locked",
+                     "closed"
+                  ]
+               }
+            ],
+            "windows": [
+               {
+                  "name": "frontLeft",
+                  "status": [
+                     "closed"
+                  ]
+               },
+               {
+                  "name": "frontRight",
+                  "status": [
+                     "closed"
+                  ]
+               },
+               {
+                  "name": "rearLeft",
+                  "status": [
+                     "closed"
+                  ]
+               },
+               {
+                  "name": "rearRight",
+                  "status": [
+                     "closed"
+                  ]
+               },
+               {
+                  "name": "roofCover",
+                  "status": [
+                     "unsupported"
+                  ]
+               },
+               {
+                  "name": "sunRoof",
+                  "status": [
+                     "closed"
+                  ]
+               }
+            ],
+            "doorLockStatus": "locked"
+         }
+      }
+   },
+   "charging": {
+      "batteryStatus": {
+         "value": {
+            "carCapturedTimestamp": "datetime.datetime(2024, 4, 11, 13, 49, 25, tzinfo=datetime.timezone.utc)",
+            "currentSOC_pct": 97,
+            "cruisingRangeElectric_km": 51
+         }
+      },
+      "chargingStatus": {
+         "value": {
+            "carCapturedTimestamp": "datetime.datetime(2024, 4, 11, 13, 49, 25, tzinfo=datetime.timezone.utc)",
+            "remainingChargingTimeToComplete_min": 15,
+            "chargingState": "charging",
+            "chargeMode": "manual",
+            "chargeType": "unsupported"
+         }
+      },
+      "plugStatus": {
+         "value": {
+            "carCapturedTimestamp": "datetime.datetime(2024, 4, 11, 13, 49, 25, tzinfo=datetime.timezone.utc)",
+            "plugConnectionState": "connected",
+            "plugLockState": "locked",
+            "externalPower": "ready",
+            "ledColor": "green"
+         }
+      },
+      "chargeMode": {
+         "value": {
+            "preferredChargeMode": "manual",
+            "availableChargeModes": [
+               "manual",
+               "timer"
+            ]
+         }
+      }
+   },
+   "chargingTimers": {
+      "chargingTimersStatus": {
+         "value": {
+            "carCapturedTimestamp": "datetime.datetime(2024, 4, 11, 13, 31, 18, tzinfo=datetime.timezone.utc)",
+            "timeInCar": "",
+            "timers": [
+               {
+                  "id": 1,
+                  "enabled": false,
+                  "climatisation": false,
+                  "preferredChargingTimes": [
+                     {
+                        "id": 1,
+                        "enabled": false,
+                        "startTimeLocal": "00:00",
+                        "endTimeLocal": "00:00"
+                     }
+                  ],
+                  "singleTimer": {
+                     "targetDateTimeLocal": "2024-04-11T12:00:00",
+                     "departureDateTimeLocal": "2024-04-11T12:00:00"
+                  }
+               },
+               {
+                  "id": 2,
+                  "enabled": false,
+                  "climatisation": false,
+                  "preferredChargingTimes": [
+                     {
+                        "id": 1,
+                        "enabled": false,
+                        "startTimeLocal": "00:00",
+                        "endTimeLocal": "00:00"
+                     }
+                  ],
+                  "singleTimer": {
+                     "targetDateTimeLocal": "2024-04-11T12:00:00",
+                     "departureDateTimeLocal": "2024-04-11T12:00:00"
+                  }
+               }
+            ]
+         }
+      }
+   },
+   "climatisation": {
+      "climatisationSettings": {
+         "value": {
+            "carCapturedTimestamp": "datetime.datetime(2024, 4, 11, 12, 7, 12, tzinfo=datetime.timezone.utc)",
+            "targetTemperature_C": 20,
+            "targetTemperature_F": 68,
+            "climatisationWithoutExternalPower": true,
+            "climatizationAtUnlock": false,
+            "windowHeatingEnabled": true,
+            "zoneFrontLeftEnabled": true,
+            "zoneFrontRightEnabled": true,
+            "zoneRearLeftEnabled": false,
+            "zoneRearRightEnabled": false
+         }
+      },
+      "climatisationStatus": {
+         "value": {
+            "carCapturedTimestamp": "datetime.datetime(2024, 4, 11, 12, 7, 4, tzinfo=datetime.timezone.utc)",
+            "remainingClimatisationTime_min": -256,
+            "climatisationState": "off"
+         }
+      },
+      "windowHeatingStatus": {
+         "value": {
+            "windowHeatingStatus": [
+               {
+                  "windowLocation": "front",
+                  "windowHeatingState": "invalid"
+               },
+               {
+                  "windowLocation": "rear",
+                  "windowHeatingState": "invalid"
+               }
+            ]
+         }
+      }
+   },
+   "fuelStatus": {
+      "rangeStatus": {
+         "value": {
+            "carCapturedTimestamp": "datetime.datetime(2024, 4, 11, 13, 49, 25, tzinfo=datetime.timezone.utc)",
+            "carType": "hybrid",
+            "primaryEngine": {
+               "type": "gasoline",
+               "currentSOC_pct": 80,
+               "remainingRange_km": 402,
+               "currentFuelLevel_pct": 80
+            },
+            "secondaryEngine": {
+               "type": "electric",
+               "currentSOC_pct": 97,
+               "remainingRange_km": 51
+            },
+            "totalRange_km": 453
+         }
+      }
+   },
+   "measurements": {
+      "rangeStatus": {
+         "value": {
+            "carCapturedTimestamp": "datetime.datetime(2024, 4, 11, 13, 49, 25, tzinfo=datetime.timezone.utc)",
+            "electricRange": 51,
+            "gasolineRange": 402,
+            "totalRange_km": 453
+         }
+      },
+      "odometerStatus": {
+         "value": {
+            "carCapturedTimestamp": "datetime.datetime(2024, 4, 11, 12, 37, 7, tzinfo=datetime.timezone.utc)",
+            "odometer": 83745
+         }
+      },
+      "fuelLevelStatus": {
+         "value": {
+            "carCapturedTimestamp": "datetime.datetime(2024, 4, 11, 13, 49, 25, tzinfo=datetime.timezone.utc)",
+            "currentFuelLevel_pct": 80,
+            "currentSOC_pct": 97,
+            "primaryEngineType": "gasoline",
+            "secondaryEngineType": "electric",
+            "carType": "hybrid"
+         }
+      }
+   },
+   "vehicleLights": {
+      "lightsStatus": {
+         "value": {
+            "carCapturedTimestamp": "datetime.datetime(2024, 4, 11, 12, 29, 37, tzinfo=datetime.timezone.utc)",
+            "lights": [
+               {
+                  "name": "right",
+                  "status": "off"
+               },
+               {
+                  "name": "left",
+                  "status": "off"
+               }
+            ]
+         }
+      }
+   },
+   "vehicleHealthInspection": {
+      "maintenanceStatus": {
+         "value": {
+            "carCapturedTimestamp": "datetime.datetime(2024, 4, 11, 12, 29, 46, tzinfo=datetime.timezone.utc)",
+            "inspectionDue_days": 718,
+            "inspectionDue_km": 30899,
+            "mileage_km": 83745,
+            "oilServiceDue_days": 353,
+            "oilServiceDue_km": 13840
+         }
+      }
+   },
+   "vehicleHealthWarnings": {
+      "warningLights": {
+         "value": {}
+      }
+   }
+}
+```
+
+### `get_climater`
+_This example data is from a 2021 Q5 PHEV_
+```json
+{
+   "climater": {
+      "settings": {
+         "targetTemperature": {
+            "timestamp": "test",
+            "content": 2975
+         },
+         "climatisationWithoutHVpower": {
+            "timestamp": "test",
+            "content": true
+         },
+         "heaterSource": {
+            "timestamp": "test",
+            "content": "electric"
+         },
+         "climaterElementSettings": {
+            "isClimatisationAtUnlock": {
+               "timestamp": "test",
+               "content": false
+            },
+            "isMirrorHeatingEnabled": {
+               "timestamp": "test",
+               "content": false
+            },
+            "zoneSettings": {
+               "zoneSetting": [
+                  {
+                     "timestamp": "test",
+                     "value": {
+                        "isEnabled": true,
+                        "position": "frontLeft"
+                     }
+                  },
+                  {
+                     "timestamp": "datetime.datetime(2024, 4, 14, 22, 45, 23, tzinfo=datetime.timezone.utc)",
+                     "value": {
+                        "isEnabled": true,
+                        "position": "frontRight"
+                     }
+                  },
+                  {
+                     "timestamp": "datetime.datetime(2024, 4, 14, 22, 45, 23, tzinfo=datetime.timezone.utc)",
+                     "value": {
+                        "isEnabled": false,
+                        "position": "rearLeft"
+                     }
+                  },
+                  {
+                     "timestamp": "datetime.datetime(2024, 4, 14, 22, 45, 23, tzinfo=datetime.timezone.utc)",
+                     "value": {
+                        "isEnabled": false,
+                        "position": "rearRight"
+                     }
+                  }
+               ]
+            }
+         }
+      },
+      "status": {
+         "climatisationStatusData": {
+            "climatisationState": {
+               "timestamp": "datetime.datetime(2024, 4, 14, 22, 45, 23, tzinfo=datetime.timezone.utc)",
+               "content": "off"
+            },
+            "climatisationStateErrorCode": {
+               "timestamp": "datetime.datetime(2024, 4, 14, 22, 45, 23, tzinfo=datetime.timezone.utc)",
+               "content": 0
+            },
+            "remainingClimatisationTime": {
+               "timestamp": "datetime.datetime(2024, 4, 14, 22, 45, 23, tzinfo=datetime.timezone.utc)",
+               "content": -256
+            },
+            "climatisationReason": {
+               "timestamp": "datetime.datetime(2024, 4, 14, 22, 45, 23, tzinfo=datetime.timezone.utc)",
+               "content": "immediate"
+            },
+            "climatisationElementStates": {
+               "isMirrorHeatingActive": {
+                  "timestamp": "datetime.datetime(2024, 4, 14, 22, 45, 23, tzinfo=datetime.timezone.utc)",
+                  "content": false
+               },
+               "extCondAvailableFL": {
+                  "timestamp": "datetime.datetime(2024, 4, 14, 22, 45, 23, tzinfo=datetime.timezone.utc)",
+                  "content": true
+               },
+               "extCondAvailableFR": {
+                  "timestamp": "datetime.datetime(2024, 4, 14, 22, 45, 23, tzinfo=datetime.timezone.utc)",
+                  "content": true
+               },
+               "extCondAvailableRL": {
+                  "timestamp": "datetime.datetime(2024, 4, 14, 22, 45, 23, tzinfo=datetime.timezone.utc)",
+                  "content": false
+               },
+               "extCondAvailableRR": {
+                  "timestamp": "datetime.datetime(2024, 4, 14, 22, 45, 23, tzinfo=datetime.timezone.utc)",
+                  "content": false
+               },
+               "zoneStates": {
+                  "zoneState": [
+                     {
+                        "timestamp": "datetime.datetime(2024, 4, 14, 22, 45, 23, tzinfo=datetime.timezone.utc)",
+                        "value": {
+                           "isActive": false,
+                           "position": "frontLeft"
+                        }
+                     },
+                     {
+                        "timestamp": "datetime.datetime(2024, 4, 14, 22, 45, 23, tzinfo=datetime.timezone.utc)",
+                        "value": {
+                           "isActive": false,
+                           "position": "frontRight"
+                        }
+                     },
+                     {
+                        "timestamp": "datetime.datetime(2024, 4, 14, 22, 45, 23, tzinfo=datetime.timezone.utc)",
+                        "value": {
+                           "isActive": false,
+                           "position": "rearLeft"
+                        }
+                     },
+                     {
+                        "timestamp": "datetime.datetime(2024, 4, 14, 22, 45, 23, tzinfo=datetime.timezone.utc)",
+                        "value": {
+                           "isActive": false,
+                           "position": "rearRight"
+                        }
+                     }
+                  ]
+               }
+            }
+         },
+         "vehicleParkingClockStatusData": {
+            "vehicleParkingClock": {
+               "timestamp": "test",
+               "content": "test"
+            }
+         }
+      }
+   }
+}
+```
+### `get_tripdata`
+_This example data is from a 2021 Q5 PHEV and has been limited to the first few entries after sorting_
+```json
+{
+   "tripDataList": {
+      "tripData": [
+         {
+            "tripType": "shortTerm",
+            "tripID": 478705029,
+            "averageElectricEngineConsumption": 333,
+            "averageFuelConsumption": 10,
+            "averageSpeed": 45,
+            "mileage": 26,
+            "startMileage": 23394,
+            "traveltime": 34,
+            "zeroEmissionDistance": 243,
+            "timestamp": "datetime.datetime(2022, 2, 9, 1, 10, 13, tzinfo=datetime.timezone.utc)",
+            "reportReason": "clamp15off",
+            "overallMileage": 23420
+         },
+         {
+            "tripType": "shortTerm",
+            "tripID": 480210986,
+            "averageElectricEngineConsumption": 196,
+            "averageFuelConsumption": 34,
+            "averageSpeed": 46,
+            "mileage": 38,
+            "startMileage": 23420,
+            "traveltime": 49,
+            "zeroEmissionDistance": 300,
+            "timestamp": "datetime.datetime(2022, 2, 10, 1, 39, 3, tzinfo=datetime.timezone.utc)",
+            "reportReason": "clamp15off",
+            "overallMileage": 23459
+         },
+         {
+            "tripType": "shortTerm",
+            "tripID": 1189901949,
+            "averageElectricEngineConsumption": 96,
+            "averageFuelConsumption": 56,
+            "averageSpeed": 90,
+            "mileage": 104,
+            "startMileage": 48874,
+            "traveltime": 69,
+            "zeroEmissionDistance": 376,
+            "timestamp": "datetime.datetime(2023, 1, 28, 15, 9, 15, tzinfo=datetime.timezone.utc)",
+            "reportReason": "clamp15off",
+            "overallMileage": 48979
+         },
+         {
+            "tripType": "shortTerm",
+            "tripID": 483172028,
+            "averageElectricEngineConsumption": 161,
+            "averageFuelConsumption": 13,
+            "averageSpeed": 67,
+            "mileage": 54,
+            "startMileage": 23459,
+            "traveltime": 47,
+            "zeroEmissionDistance": 466,
+            "timestamp": "datetime.datetime(2022, 2, 11, 19, 52, 32, tzinfo=datetime.timezone.utc)",
+            "reportReason": "clamp15off",
+            "overallMileage": 23513
+         },
+         {
+            "tripType": "shortTerm",
+            "tripID": 483258681,
+            "averageElectricEngineConsumption": 217,
+            "averageFuelConsumption": 160,
+            "averageSpeed": 24,
+            "mileage": 5,
+            "startMileage": 23513,
+            "traveltime": 14,
+            "zeroEmissionDistance": 14,
+            "timestamp": "datetime.datetime(2022, 2, 11, 22, 40, 2, tzinfo=datetime.timezone.utc)",
+            "reportReason": "clamp15off",
+            "overallMileage": 23519
+         }
+      ]
+   }
+}
+```
