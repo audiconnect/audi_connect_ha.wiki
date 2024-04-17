@@ -1,5 +1,5 @@
 ## Status Report
-### 2021 Q5 PHEV_
+### 2021 Q5 PHEV
 ```json
 
 {
