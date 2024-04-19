@@ -1,5 +1,5 @@
 ## Status Report
-### Audi Q5 (Model year:2021) - PHEV
+### Audi Q5 (Model year: 2021) - PHEV
 ```json
 
 {
@@ -292,7 +292,7 @@
    }
 }
 ```
-### Q4 BEV
+### Audi Q4 (Model year: ????) - BEV
 ```json
 {
   "access": {
@@ -1072,7 +1072,7 @@
    }
 }
 ```
-### Audi S4 Avant
+### Audi S4 Avant (Model year: ????) - ICE
 ```json
 {
    "access":{
