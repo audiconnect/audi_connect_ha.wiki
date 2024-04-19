@@ -1351,7 +1351,7 @@
 ```
 
 ## Get Climater
-### 2021 Q5 PHEV
+### Audi Q5 (Model year: 2021) - PHEV
 ```json
 {
    "climater": {
@@ -1495,7 +1495,7 @@
 }
 ```
 ## Get Trip Data
-### 2021 Q5 PHEV
+### Audi Q5 (Model year: 2021) - PHEV
 _Data has been limited to 5 entries, but actual data returned is extensive_
 ```json
 {
