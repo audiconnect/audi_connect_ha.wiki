@@ -628,7 +628,7 @@
 }
 
 ```
-### Audi A4 Avant design 2.0 TFSI S tronic (Model year: 2018)
+### Audi A4 Avant design 2.0 TFSI S tronic (Model year: 2018) - ICE
 ```json
 {
    "access":{
@@ -847,7 +847,7 @@
 }
 ```
 
-### Audi A5 Sportback advanced 40 TFSI S tronic (Model year: 2021)
+### Audi A5 Sportback advanced 40 TFSI S tronic (Model year: 2021) - ICE
 ```json
 {
    "access":{
