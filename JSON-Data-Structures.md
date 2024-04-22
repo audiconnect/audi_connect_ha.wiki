@@ -7,7 +7,7 @@
       "accessStatus": {
          "value": {
             "overallStatus": "safe",
-            "carCapturedTimestamp": "datetime.datetime(2024, 4, 11, 12, 37, 7, tzinfo=datetime.timezone.utc)",
+            "carCapturedTimestamp": datetime.datetime(2024, 4, 11, 12, 37, 7, tzinfo=datetime.timezone.utc),
             "doors": [
                {
                   "name": "bonnet",
@@ -96,14 +96,14 @@
    "charging": {
       "batteryStatus": {
          "value": {
-            "carCapturedTimestamp": "datetime.datetime(2024, 4, 11, 13, 49, 25, tzinfo=datetime.timezone.utc)",
+            "carCapturedTimestamp": datetime.datetime(2024, 4, 11, 13, 49, 25, tzinfo=datetime.timezone.utc),
             "currentSOC_pct": 97,
             "cruisingRangeElectric_km": 51
          }
       },
       "chargingStatus": {
          "value": {
-            "carCapturedTimestamp": "datetime.datetime(2024, 4, 11, 13, 49, 25, tzinfo=datetime.timezone.utc)",
+            "carCapturedTimestamp": datetime.datetime(2024, 4, 11, 13, 49, 25, tzinfo=datetime.timezone.utc),
             "remainingChargingTimeToComplete_min": 15,
             "chargingState": "charging",
             "chargeMode": "manual",
@@ -112,7 +112,7 @@
       },
       "plugStatus": {
          "value": {
-            "carCapturedTimestamp": "datetime.datetime(2024, 4, 11, 13, 49, 25, tzinfo=datetime.timezone.utc)",
+            "carCapturedTimestamp": datetime.datetime(2024, 4, 11, 13, 49, 25, tzinfo=datetime.timezone.utc),
             "plugConnectionState": "connected",
             "plugLockState": "locked",
             "externalPower": "ready",
@@ -132,7 +132,7 @@
    "chargingTimers": {
       "chargingTimersStatus": {
          "value": {
-            "carCapturedTimestamp": "datetime.datetime(2024, 4, 11, 13, 31, 18, tzinfo=datetime.timezone.utc)",
+            "carCapturedTimestamp": datetime.datetime(2024, 4, 11, 13, 31, 18, tzinfo=datetime.timezone.utc),
             "timeInCar": "",
             "timers": [
                {
@@ -176,7 +176,7 @@
    "climatisation": {
       "climatisationSettings": {
          "value": {
-            "carCapturedTimestamp": "datetime.datetime(2024, 4, 11, 12, 7, 12, tzinfo=datetime.timezone.utc)",
+            "carCapturedTimestamp": datetime.datetime(2024, 4, 11, 12, 7, 12, tzinfo=datetime.timezone.utc),
             "targetTemperature_C": 20,
             "targetTemperature_F": 68,
             "climatisationWithoutExternalPower": true,
@@ -190,7 +190,7 @@
       },
       "climatisationStatus": {
          "value": {
-            "carCapturedTimestamp": "datetime.datetime(2024, 4, 11, 12, 7, 4, tzinfo=datetime.timezone.utc)",
+            "carCapturedTimestamp": datetime.datetime(2024, 4, 11, 12, 7, 4, tzinfo=datetime.timezone.utc),
             "remainingClimatisationTime_min": -256,
             "climatisationState": "off"
          }
@@ -213,7 +213,7 @@
    "fuelStatus": {
       "rangeStatus": {
          "value": {
-            "carCapturedTimestamp": "datetime.datetime(2024, 4, 11, 13, 49, 25, tzinfo=datetime.timezone.utc)",
+            "carCapturedTimestamp": datetime.datetime(2024, 4, 11, 13, 49, 25, tzinfo=datetime.timezone.utc),
             "carType": "hybrid",
             "primaryEngine": {
                "type": "gasoline",
@@ -233,7 +233,7 @@
    "measurements": {
       "rangeStatus": {
          "value": {
-            "carCapturedTimestamp": "datetime.datetime(2024, 4, 11, 13, 49, 25, tzinfo=datetime.timezone.utc)",
+            "carCapturedTimestamp": datetime.datetime(2024, 4, 11, 13, 49, 25, tzinfo=datetime.timezone.utc),
             "electricRange": 51,
             "gasolineRange": 402,
             "totalRange_km": 453
@@ -241,13 +241,13 @@
       },
       "odometerStatus": {
          "value": {
-            "carCapturedTimestamp": "datetime.datetime(2024, 4, 11, 12, 37, 7, tzinfo=datetime.timezone.utc)",
+            "carCapturedTimestamp": datetime.datetime(2024, 4, 11, 12, 37, 7, tzinfo=datetime.timezone.utc),
             "odometer": 83745
          }
       },
       "fuelLevelStatus": {
          "value": {
-            "carCapturedTimestamp": "datetime.datetime(2024, 4, 11, 13, 49, 25, tzinfo=datetime.timezone.utc)",
+            "carCapturedTimestamp": datetime.datetime(2024, 4, 11, 13, 49, 25, tzinfo=datetime.timezone.utc),
             "currentFuelLevel_pct": 80,
             "currentSOC_pct": 97,
             "primaryEngineType": "gasoline",
@@ -259,7 +259,7 @@
    "vehicleLights": {
       "lightsStatus": {
          "value": {
-            "carCapturedTimestamp": "datetime.datetime(2024, 4, 11, 12, 29, 37, tzinfo=datetime.timezone.utc)",
+            "carCapturedTimestamp": datetime.datetime(2024, 4, 11, 12, 29, 37, tzinfo=datetime.timezone.utc),
             "lights": [
                {
                   "name": "right",
@@ -276,7 +276,7 @@
    "vehicleHealthInspection": {
       "maintenanceStatus": {
          "value": {
-            "carCapturedTimestamp": "datetime.datetime(2024, 4, 11, 12, 29, 46, tzinfo=datetime.timezone.utc)",
+            "carCapturedTimestamp": datetime.datetime(2024, 4, 11, 12, 29, 46, tzinfo=datetime.timezone.utc),
             "inspectionDue_days": 718,
             "inspectionDue_km": 30899,
             "mileage_km": 83745,
@@ -931,14 +931,14 @@
   "charging": {
     "batteryStatus": {
       "value": {
-        "carCapturedTimestamp": "datetime.datetime(2024, 4, 10, 4, 15, 49, tzinfo=datetime.timezone.utc)",
+        "carCapturedTimestamp": datetime.datetime(2024, 4, 10, 4, 15, 49, tzinfo=datetime.timezone.utc),
         "currentSOC_pct": 66,
         "cruisingRangeElectric_km": 177
       }
     },
     "chargingStatus": {
       "value": {
-        "carCapturedTimestamp": "datetime.datetime(2024, 4, 10, 4, 15, 49, tzinfo=datetime.timezone.utc)",
+        "carCapturedTimestamp": datetime.datetime(2024, 4, 10, 4, 15, 49, tzinfo=datetime.timezone.utc),
         "remainingChargingTimeToComplete_min": 0,
         "chargingState": "notReadyForCharging",
         "chargeMode": "manual",
@@ -950,13 +950,13 @@
     },
     "chargingSettings": {
       "value": {
-        "carCapturedTimestamp": "datetime.datetime(2024, 4, 10, 4, 15, 45, tzinfo=datetime.timezone.utc)",
+        "carCapturedTimestamp": datetime.datetime(2024, 4, 10, 4, 15, 45, tzinfo=datetime.timezone.utc),
         "targetSOC_pct": 90
       }
     },
     "plugStatus": {
       "value": {
-        "carCapturedTimestamp": "datetime.datetime(2024, 4, 10, 4, 16, 30, tzinfo=datetime.timezone.utc)",
+        "carCapturedTimestamp": datetime.datetime(2024, 4, 10, 4, 16, 30, tzinfo=datetime.timezone.utc),
         "plugConnectionState": "disconnected",
         "plugLockState": "unlocked",
         "externalPower": "unavailable",
@@ -981,8 +981,8 @@
   "chargingTimers": {
     "chargingTimersStatus": {
       "value": {
-        "carCapturedTimestamp": "datetime.datetime(2024, 4, 10, 4, 15, 45, tzinfo=datetime.timezone.utc)",
-        "timeInCar": "datetime.datetime(2024, 4, 10, 6, 15, 46, tzinfo=datetime.timezone(datetime.timedelta(seconds=7200)))",
+        "carCapturedTimestamp": datetime.datetime(2024, 4, 10, 4, 15, 45, tzinfo=datetime.timezone.utc),
+        "timeInCar": datetime.datetime(2024, 4, 10, 6, 15, 46, tzinfo=datetime.timezone(datetime.timedelta(seconds=7200))),
         "timers": [
           {
             "id": 1,
@@ -1045,7 +1045,7 @@
   "climatisation": {
     "climatisationSettings": {
       "value": {
-        "carCapturedTimestamp": "datetime.datetime(2024, 4, 10, 4, 15, 48, tzinfo=datetime.timezone.utc)",
+        "carCapturedTimestamp": datetime.datetime(2024, 4, 10, 4, 15, 48, tzinfo=datetime.timezone.utc),
         "targetTemperature_C": 21,
         "targetTemperature_F": 70,
         "unitInCar": "celsius",
@@ -1057,13 +1057,13 @@
     },
     "climatisationStatus": {
       "value": {
-        "carCapturedTimestamp": "datetime.datetime(2024, 4, 10, 4, 15, 49, tzinfo=datetime.timezone.utc)",
+        "carCapturedTimestamp": datetime.datetime(2024, 4, 10, 4, 15, 49, tzinfo=datetime.timezone.utc),
         "climatisationState": "off"
       }
     },
     "windowHeatingStatus": {
       "value": {
-        "carCapturedTimestamp": "datetime.datetime(2024, 4, 10, 4, 15, 49, tzinfo=datetime.timezone.utc)",
+        "carCapturedTimestamp": datetime.datetime(2024, 4, 10, 4, 15, 49, tzinfo=datetime.timezone.utc),
         "windowHeatingStatus": [
           {
             "windowLocation": "front",
@@ -1080,7 +1080,7 @@
   "fuelStatus": {
     "rangeStatus": {
       "value": {
-        "carCapturedTimestamp": "datetime.datetime(2024, 4, 10, 4, 15, 49, tzinfo=datetime.timezone.utc)",
+        "carCapturedTimestamp": datetime.datetime(2024, 4, 10, 4, 15, 49, tzinfo=datetime.timezone.utc),
         "carType": "electric",
         "primaryEngine": {
           "type": "electric",
@@ -1917,21 +1917,21 @@
                      }
                   },
                   {
-                     "timestamp": "datetime.datetime(2024, 4, 14, 22, 45, 23, tzinfo=datetime.timezone.utc)",
+                     "timestamp": datetime.datetime(2024, 4, 14, 22, 45, 23, tzinfo=datetime.timezone.utc),
                      "value": {
                         "isEnabled": true,
                         "position": "frontRight"
                      }
                   },
                   {
-                     "timestamp": "datetime.datetime(2024, 4, 14, 22, 45, 23, tzinfo=datetime.timezone.utc)",
+                     "timestamp": datetime.datetime(2024, 4, 14, 22, 45, 23, tzinfo=datetime.timezone.utc),
                      "value": {
                         "isEnabled": false,
                         "position": "rearLeft"
                      }
                   },
                   {
-                     "timestamp": "datetime.datetime(2024, 4, 14, 22, 45, 23, tzinfo=datetime.timezone.utc)",
+                     "timestamp": datetime.datetime(2024, 4, 14, 22, 45, 23, tzinfo=datetime.timezone.utc),
                      "value": {
                         "isEnabled": false,
                         "position": "rearRight"
@@ -1944,67 +1944,67 @@
       "status": {
          "climatisationStatusData": {
             "climatisationState": {
-               "timestamp": "datetime.datetime(2024, 4, 14, 22, 45, 23, tzinfo=datetime.timezone.utc)",
+               "timestamp": datetime.datetime(2024, 4, 14, 22, 45, 23, tzinfo=datetime.timezone.utc),
                "content": "off"
             },
             "climatisationStateErrorCode": {
-               "timestamp": "datetime.datetime(2024, 4, 14, 22, 45, 23, tzinfo=datetime.timezone.utc)",
+               "timestamp": datetime.datetime(2024, 4, 14, 22, 45, 23, tzinfo=datetime.timezone.utc),
                "content": 0
             },
             "remainingClimatisationTime": {
-               "timestamp": "datetime.datetime(2024, 4, 14, 22, 45, 23, tzinfo=datetime.timezone.utc)",
+               "timestamp": datetime.datetime(2024, 4, 14, 22, 45, 23, tzinfo=datetime.timezone.utc),
                "content": -256
             },
             "climatisationReason": {
-               "timestamp": "datetime.datetime(2024, 4, 14, 22, 45, 23, tzinfo=datetime.timezone.utc)",
+               "timestamp": datetime.datetime(2024, 4, 14, 22, 45, 23, tzinfo=datetime.timezone.utc),
                "content": "immediate"
             },
             "climatisationElementStates": {
                "isMirrorHeatingActive": {
-                  "timestamp": "datetime.datetime(2024, 4, 14, 22, 45, 23, tzinfo=datetime.timezone.utc)",
+                  "timestamp": datetime.datetime(2024, 4, 14, 22, 45, 23, tzinfo=datetime.timezone.utc),
                   "content": false
                },
                "extCondAvailableFL": {
-                  "timestamp": "datetime.datetime(2024, 4, 14, 22, 45, 23, tzinfo=datetime.timezone.utc)",
+                  "timestamp": datetime.datetime(2024, 4, 14, 22, 45, 23, tzinfo=datetime.timezone.utc),
                   "content": true
                },
                "extCondAvailableFR": {
-                  "timestamp": "datetime.datetime(2024, 4, 14, 22, 45, 23, tzinfo=datetime.timezone.utc)",
+                  "timestamp": datetime.datetime(2024, 4, 14, 22, 45, 23, tzinfo=datetime.timezone.utc),
                   "content": true
                },
                "extCondAvailableRL": {
-                  "timestamp": "datetime.datetime(2024, 4, 14, 22, 45, 23, tzinfo=datetime.timezone.utc)",
+                  "timestamp": datetime.datetime(2024, 4, 14, 22, 45, 23, tzinfo=datetime.timezone.utc),
                   "content": false
                },
                "extCondAvailableRR": {
-                  "timestamp": "datetime.datetime(2024, 4, 14, 22, 45, 23, tzinfo=datetime.timezone.utc)",
+                  "timestamp": datetime.datetime(2024, 4, 14, 22, 45, 23, tzinfo=datetime.timezone.utc),
                   "content": false
                },
                "zoneStates": {
                   "zoneState": [
                      {
-                        "timestamp": "datetime.datetime(2024, 4, 14, 22, 45, 23, tzinfo=datetime.timezone.utc)",
+                        "timestamp": datetime.datetime(2024, 4, 14, 22, 45, 23, tzinfo=datetime.timezone.utc),
                         "value": {
                            "isActive": false,
                            "position": "frontLeft"
                         }
                      },
                      {
-                        "timestamp": "datetime.datetime(2024, 4, 14, 22, 45, 23, tzinfo=datetime.timezone.utc)",
+                        "timestamp": datetime.datetime(2024, 4, 14, 22, 45, 23, tzinfo=datetime.timezone.utc),
                         "value": {
                            "isActive": false,
                            "position": "frontRight"
                         }
                      },
                      {
-                        "timestamp": "datetime.datetime(2024, 4, 14, 22, 45, 23, tzinfo=datetime.timezone.utc)",
+                        "timestamp": datetime.datetime(2024, 4, 14, 22, 45, 23, tzinfo=datetime.timezone.utc),
                         "value": {
                            "isActive": false,
                            "position": "rearLeft"
                         }
                      },
                      {
-                        "timestamp": "datetime.datetime(2024, 4, 14, 22, 45, 23, tzinfo=datetime.timezone.utc)",
+                        "timestamp": datetime.datetime(2024, 4, 14, 22, 45, 23, tzinfo=datetime.timezone.utc),
                         "value": {
                            "isActive": false,
                            "position": "rearRight"
@@ -2041,7 +2041,7 @@ _Data has been limited to 5 entries, but actual data returned is extensive_
             "startMileage": 23394,
             "traveltime": 34,
             "zeroEmissionDistance": 243,
-            "timestamp": "datetime.datetime(2022, 2, 9, 1, 10, 13, tzinfo=datetime.timezone.utc)",
+            "timestamp": datetime.datetime(2022, 2, 9, 1, 10, 13, tzinfo=datetime.timezone.utc),
             "reportReason": "clamp15off",
             "overallMileage": 23420
          },
@@ -2055,7 +2055,7 @@ _Data has been limited to 5 entries, but actual data returned is extensive_
             "startMileage": 23420,
             "traveltime": 49,
             "zeroEmissionDistance": 300,
-            "timestamp": "datetime.datetime(2022, 2, 10, 1, 39, 3, tzinfo=datetime.timezone.utc)",
+            "timestamp": datetime.datetime(2022, 2, 10, 1, 39, 3, tzinfo=datetime.timezone.utc),
             "reportReason": "clamp15off",
             "overallMileage": 23459
          },
@@ -2069,7 +2069,7 @@ _Data has been limited to 5 entries, but actual data returned is extensive_
             "startMileage": 48874,
             "traveltime": 69,
             "zeroEmissionDistance": 376,
-            "timestamp": "datetime.datetime(2023, 1, 28, 15, 9, 15, tzinfo=datetime.timezone.utc)",
+            "timestamp": datetime.datetime(2023, 1, 28, 15, 9, 15, tzinfo=datetime.timezone.utc),
             "reportReason": "clamp15off",
             "overallMileage": 48979
          },
@@ -2083,7 +2083,7 @@ _Data has been limited to 5 entries, but actual data returned is extensive_
             "startMileage": 23459,
             "traveltime": 47,
             "zeroEmissionDistance": 466,
-            "timestamp": "datetime.datetime(2022, 2, 11, 19, 52, 32, tzinfo=datetime.timezone.utc)",
+            "timestamp": datetime.datetime(2022, 2, 11, 19, 52, 32, tzinfo=datetime.timezone.utc),
             "reportReason": "clamp15off",
             "overallMileage": 23513
          },
@@ -2097,7 +2097,7 @@ _Data has been limited to 5 entries, but actual data returned is extensive_
             "startMileage": 23513,
             "traveltime": 14,
             "zeroEmissionDistance": 14,
-            "timestamp": "datetime.datetime(2022, 2, 11, 22, 40, 2, tzinfo=datetime.timezone.utc)",
+            "timestamp": datetime.datetime(2022, 2, 11, 22, 40, 2, tzinfo=datetime.timezone.utc),
             "reportReason": "clamp15off",
             "overallMileage": 23519
          }
