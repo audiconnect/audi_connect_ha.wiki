@@ -297,7 +297,7 @@
              "iconName": "E150_yellow.svg",
              "messageId": "warning.msgA2A0",
              "serviceLead": null,
-             "timeOfOccurrence": "2025-03-12T20:53:59Z",
+             "timeOfOccurrence": datetime.datetime(2025, 3, 12, 20, 53, 59, tzinfo=datetime.timezone.utc),
              "iconColor": "YELLOW",
              "oruRelevant": "notOnlineUpdateRelevant",
              "type": "stoWarning"
