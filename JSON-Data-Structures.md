@@ -1895,6 +1895,206 @@
    }
 }
 ```
+### Audi Q6 E-tron (Model year: 2024) - BEV
+```json
+{
+  "access": {
+    "accessStatus": {
+      "value": {
+        "overallStatus": "safe",
+        "carCapturedTimestamp": "2025-03-12T16:43:03Z",
+        "doors": [
+          { "name": "bonnet", "status": ["closed"] },
+          { "name": "frontLeft", "status": ["locked", "closed"] },
+          { "name": "frontRight", "status": ["locked", "closed"] },
+          { "name": "rearLeft", "status": ["locked", "closed"] },
+          { "name": "rearRight", "status": ["locked", "closed"] },
+          { "name": "trunk", "status": ["locked", "closed"] }
+        ],
+        "windows": [
+          { "name": "frontLeft", "status": ["closed"] },
+          { "name": "frontRight", "status": ["closed"] },
+          { "name": "rearLeft", "status": ["closed"] },
+          { "name": "rearRight", "status": ["closed"] },
+          { "name": "roofCover", "status": ["unsupported"] },
+          { "name": "sunRoof", "status": ["closed"] }
+        ],
+        "doorLockStatus": "locked"
+      }
+    }
+  },
+  "batteryChargingCare": {
+    "chargingCareSettings": {
+      "value": { "batteryCareMode": "activated" }
+    }
+  },
+  "charging": {
+    "batteryStatus": {
+      "value": {
+        "carCapturedTimestamp": "2025-03-11T17:44:41Z",
+        "currentSOC_pct": 76,
+        "cruisingRangeElectric_km": 325,
+        "navigationTargetSOC_pct": 0
+      }
+    },
+    "chargingStatus": {
+      "value": {
+        "carCapturedTimestamp": "2025-03-11T17:44:41Z",
+        "chargingState": "notReadyForCharging",
+        "chargeMode": "timer",
+        "chargePower_kW": 0,
+        "chargeRate_kmph": 0,
+        "chargeType": "ac",
+        "chargingSettings": "profile",
+        "chargingScenario": "off"
+      }
+    },
+    "chargingSettings": {
+      "value": {
+        "carCapturedTimestamp": "2025-03-11T17:44:41Z",
+        "maxChargeCurrentAC": "invalid",
+        "autoUnlockPlugWhenCharged": "off",
+        "autoUnlockPlugWhenChargedAC": "off",
+        "targetSOC_pct": 80
+      }
+    },
+    "plugStatus": {
+      "value": {
+        "carCapturedTimestamp": "2025-03-11T20:20:23Z",
+        "plugConnectionState": "disconnected",
+        "plugLockState": "unlocked",
+        "externalPower": "invalid",
+        "ledColor": "invalid"
+      }
+    },
+    "chargeMode": {
+      "value": {
+        "preferredChargeMode": "timer",
+        "availableChargeModes": ["manual", "timer"]
+      }
+    }
+  },
+  "chargingProfiles": {
+    "chargingProfilesStatus": {
+      "value": {
+        "carCapturedTimestamp": "2025-03-12T16:43:22.5268412Z",
+        "timeInCar": "2025-03-12T17:43:22Z",
+        "vehiclePositionedInProfileID": 1,
+        "nextChargingTimer": { "id": 0, "targetSOCreachable": "invalid" },
+        "profiles": [
+          {
+            "id": 1,
+            "name": "Hjemme",
+            "maxChargingCurrent": "max",
+            "minSOC_pct": 25,
+            "options": {
+              "autoUnlockPlugWhenCharged": "invalid",
+              "usePreferredChargingTimes": false
+            },
+            "preferredChargingTimes": [
+              { "id": 1, "enabled": true, "startTime": "23:05", "endTime": "05:00" }
+            ],
+            "position": { "lat": XX.XXXXXX, "lon": XX.XXXXX, "alt": 0, "gpsRadius_m": 100 } # Note long/lat numbers were redacted
+          }
+        ]
+      }
+    }
+  },
+  "climatisation": {
+    "climatisationSettings": {
+      "value": {
+        "carCapturedTimestamp": "2025-03-11T17:44:41Z",
+        "targetTemperature_C": 22,
+        "targetTemperature_F": 72,
+        "unitInCar": "celsius",
+        "climatisationMode": "comfort",
+        "climatizationAtUnlock": false,
+        "windowHeatingEnabled": true,
+        "zoneFrontLeftEnabled": true,
+        "zoneFrontRightEnabled": true,
+        "zoneRearLeftEnabled": false,
+        "zoneRearRightEnabled": false
+      }
+    },
+    "climatisationStatus": {
+      "value": {
+        "carCapturedTimestamp": "2025-03-11T17:44:42Z",
+        "remainingClimatisationTime_min": 0,
+        "climatisationState": "off"
+      }
+    }
+  },
+  "fuelStatus": {
+    "rangeStatus": {
+      "value": {
+        "carCapturedTimestamp": "2025-03-12T16:43:03Z",
+        "carType": "electric",
+        "primaryEngine": { "type": "electric", "currentSOC_pct": 76, "remainingRange_km": 325 },
+        "totalRange_km": 325
+      }
+    }
+  },
+  "measurements": {
+    "rangeStatus": {
+      "value": {
+        "carCapturedTimestamp": "2025-03-12T16:43:03Z",
+        "electricRange": 325,
+        "totalRange_km": 325
+      }
+    },
+    "odometerStatus": {
+      "value": {
+        "carCapturedTimestamp": "2025-03-12T16:43:03Z",
+        "odometer": 13851
+      }
+    },
+    "fuelLevelStatus": {
+      "value": {
+        "carCapturedTimestamp": "2025-03-12T16:43:03Z",
+        "currentSOC_pct": 76,
+        "primaryEngineType": "electric",
+        "carType": "electric"
+      }
+    }
+  },
+  "vehicleLights": {
+    "lightsStatus": {
+      "value": {
+        "carCapturedTimestamp": "2025-03-12T16:43:03Z",
+        "lights": [
+          { "name": "right", "status": "off" },
+          { "name": "left", "status": "off" }
+        ]
+      }
+    }
+  },
+  "vehicleHealthInspection": {
+    "maintenanceStatus": {
+      "value": {
+        "carCapturedTimestamp": "2025-03-12T16:43:05Z",
+        "inspectionDue_days": 588,
+        "mileage_km": 13851
+      }
+    }
+  },
+  "vehicleHealthWarnings": {
+    "warningLights": {
+      "value": {
+        "campaigns": [
+          {
+            "eventId": "06XL",
+            "text": "S-Software update to combined release 03.01.00/C (28.11.01)",
+            "timeOfOccurrence": "2024-12-19T00:00:00Z",
+            "oruRelevant": "notOnlineUpdateRelevant",
+            "type": "customerServiceCampaign"
+          }
+        ]
+      }
+    }
+  }
+}
+```
+
 
 ## Get Climater
 ### Audi Q5 (Model year: 2021) - PHEV
