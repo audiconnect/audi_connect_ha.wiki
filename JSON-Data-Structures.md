@@ -286,10 +286,26 @@
       }
    },
    "vehicleHealthWarnings": {
-      "warningLights": {
-         "value": {}
+     "warningLights": {
+       "value": {
+         "warningLights": [
+           {
+             "text": "Please refuel and charge the battery! (Total range: see instrument cluster)",
+             "category": "",
+             "priority": "",
+             "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4NCA0NCI+PGRlZnM+PHN0eWxlPi5jbHMtMSwuY2xzLTR7ZmlsbDojZmZkZDNmO30uY2xzLTIsLmNscy0ze2ZpbGw6bm9uZTtzdHJva2U6I2ZmZGQzZjtzdHJva2UtbWl0ZXJsaW1pdDoxMDtzdHJva2Utd2lkdGg6MnB4O30uY2xzLTIsLmNscy00e2ZpbGwtcnVsZTpldmVub2RkO308L3N0eWxlPjwvZGVmcz48ZyBpZD0iRTE1MF9mdWVsX3BoZXZfcmFuZ2VfdG90YWwiPjxnIGlkPSJWZXJzaW9uXzMtMiIgZGF0YS1uYW1lPSJWZXJzaW9uXzMiPjxwYXRoIGNsYXNzPSJjbHMtMSIgZD0iTTc0LjU3NzYxLDEwSDc2djQuNTEzOTJhMy45NzEyNiwzLjk3MTI2LDAsMCwxLTMuMDA2ODQsNC4xMDc4NmwtLjI0NS4wNTM0NS0xLjEwMzQ1LjAxNzg4LS4yNDk2Ni0uMDUxNjNBNC4yNjUxMyw0LjI2NTEzLDAsMCwxLDY4LDE0LjYxMzg1VjEwaDEuNDQ2NDFWNkg3MXY0aDJWNmgxLjU3NzYxWiIvPjxwYXRoIGNsYXNzPSJjbHMtMiIgZD0iTTQ1LjAwODksMzcuNzQ4NzlWNy4yNDgxM0M0NS4wMDg5LDYuMTI4NjMsNDUuNjI3NDUsNSw0Ni43NDU2MSw1SDU5LjkwNTQzYTIuMjc3ODQsMi4yNzc4NCwwLDAsMSwyLjA4NDY2LDIuMjQ4MTNWMzcuNzQ4NzkiLz48cGF0aCBjbGFzcz0iY2xzLTMiIGQ9Ik01OSwxN0g0OCIvPjxwYXRoIGNsYXNzPSJjbHMtMyIgZD0iTTYyLjExMDkzLDE4aDIuMzY1NjFDNjUuODM4MDUsMTgsNjcsMTkuNzQ1NTIsNjcsMjAuODcwNFYzMGMwLDIuMTM0NzMuMjA2MjQsNC4xNTMxNywyLjUsNC4xNTMxN1M3MiwzMi4xNjE2Niw3MiwzMFYxNyIvPjxwYXRoIGNsYXNzPSJjbHMtMSIgZD0iTTQyLDM3SDY1djJINDJaIi8+PHBhdGggY2xhc3M9ImNscy0yIiBkPSJNMTAuMDUwNTIsMzcuNzQ4NzlWNy4yNDgxM0EyLjAzMzU1LDIuMDMzNTUsMCwwLDEsMTEuODg4NjgsNUgyNS44MTcxNmEyLjMzNTkzLDIuMzM1OTMsMCwwLDEsMi4yMDY0MiwyLjI0ODEzVjM3Ljc0ODc5Ii8+PHBhdGggY2xhc3M9ImNscy0zIiBkPSJNMjUsMTdIMTMiLz48cGF0aCBjbGFzcz0iY2xzLTMiIGQ9Ik0yOC4wMjM1OCwxOC4yNDYzM3MxLjUwNzU0LjAwNjM4LDIuMzY1NjIuMDA2MzhBMi45MTg2MSwyLjkxODYxLDAsMCwxLDMzLDIwLjg3MDRWMzBjMCwyLjEzNDczLjIwNjI0LDQuMTUzMTcsMi41LDQuMTUzMTdTMzgsMzIuMTYxNjYsMzgsMzBWMTIiLz48cGF0aCBjbGFzcz0iY2xzLTEiIGQ9Ik07LDM3SDMxdjJIN1oiLz48cGF0aCBjbGFzcz0iY2xzLTQiIGQ9Ik0zNi44Nzg4NSw3LjkzMzIzQTEzLjYwNTQzLDEzLjYwNTQzLDAsMCwwLDMxLjczMSw0LjcyNTUybC0uMDU2Ny0uMDAwODVMMzEuMjYwNzQsNS44NjZhMTguMjg3MjksMTguMjg3MjksMCwwLDEsNC4yNTY2NiwzLjY1NzljMS45OTQ2OCwyLjQ3NDEyLDIuMTYzMzMsNy4yMzM0NiwyLjE2MzMzLDcuMjMzNDZsMi45NDQ2NC0yLjU1NTc5QTE5LjkwNDQxLDE5LjkwNDQxLDAsMCwwLDM2Ljg3ODg1LDcuOTMzMjNaIi8+PC9nPjwvZz48L3N2Zz4=",
+             "iconName": "E150_yellow.svg",
+             "messageId": "warning.msgA2A0",
+             "serviceLead": null,
+             "timeOfOccurrence": "2025-03-12T20:53:59Z",
+             "iconColor": "YELLOW",
+             "oruRelevant": "notOnlineUpdateRelevant",
+             "type": "stoWarning"
+          }
+        ]
       }
-   }
+    }
+  }
 }
 ```
 ### Audi Q4 e-tron® Premium 50 e-tron® quattro® (Model year: 2023)
